@@ -5,6 +5,16 @@ from math import isqrt, factorial, gcd
 from functools import lru_cache
 
 app = Flask(__name__)
+CORS(
+    app,
+    resources={
+        r"/api/*": {
+            "origins": [
+                "https://mkasture1963.github.io"
+            ]
+        }
+    }
+)
 # Restrict browser origins after deployment; local development remains supported.
 allowed_origin = os.environ.get("FRONTEND_ORIGIN", "").strip()
 if allowed_origin:
