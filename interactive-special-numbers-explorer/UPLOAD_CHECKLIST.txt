@@ -1,0 +1,14 @@
+GITHUB UPLOAD CHECKLIST
+[ ] Create a new PUBLIC repository: interactive-special-numbers-explorer
+[ ] Upload the contents of this package to repository root (not the enclosing folder)
+[ ] Confirm docs/index.html exists
+[ ] Confirm docs/assets/styles.css, app.js, api-config.js exist
+[ ] Confirm backend/app.py and backend/requirements.txt exist
+[ ] Commit to main
+[ ] Settings > Pages > Source: GitHub Actions
+[ ] Actions workflow succeeds and Pages URL becomes available
+[ ] Deploy backend on Render (Phase B)
+[ ] Set Render FRONTEND_ORIGIN to exact Pages origin
+[ ] Update docs/assets/api-config.js with Render base URL
+[ ] Commit/push frontend API config update
+[ ] Test Explore and Generate sequence on public website

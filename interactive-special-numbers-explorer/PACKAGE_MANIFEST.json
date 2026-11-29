@@ -1,0 +1,27 @@
+{
+  "project": "Interactive Special Numbers Explorer",
+  "version": "1.0.0",
+  "release_package": "GitHub Phase A + Phase B",
+  "contents": [
+    ".github/workflows/pages.yml",
+    ".gitignore",
+    "CITATION.cff",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "LICENSE.txt",
+    "README.md",
+    "SECURITY.md",
+    "UPLOAD_CHECKLIST.txt",
+    "backend/.env.example",
+    "backend/Procfile",
+    "backend/app.py",
+    "backend/render.yaml",
+    "backend/requirements.txt",
+    "backend/runtime.txt",
+    "docs/.nojekyll",
+    "docs/assets/api-config.js",
+    "docs/assets/app.js",
+    "docs/assets/styles.css",
+    "docs/index.html"
+  ]
+}

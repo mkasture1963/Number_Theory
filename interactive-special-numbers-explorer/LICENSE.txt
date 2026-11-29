@@ -1,0 +1,9 @@
+Copyright (c) 2026 Prof. Madhukar Kasture
+
+All rights reserved.
+
+The source files are made publicly viewable through this repository for
+educational inspection. No permission is granted by this notice to reproduce,
+modify, redistribute, sublicense, or use the work commercially.
+
+A separate open-source license may be added by the copyright holder.

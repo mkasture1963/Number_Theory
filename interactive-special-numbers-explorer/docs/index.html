@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INTERACTIVE SPECIAL NUMBERS EXPLORER</title>
+<link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+<div id="digit-field" aria-hidden="true"></div>
+<header class="topbar">
+  <div class="brand">SNX <span>NUMBER THEORY LAB</span></div>
+  <nav class="navigation" aria-label="Screen navigation">
+    <button id="prevBtn" class="nav-action">← Previous Screen</button>
+    <div id="screenNumbers" class="screen-numbers"></div>
+    <button id="nextBtn" class="nav-action">Next Screen →</button>
+  </nav>
+</header>
+
+<main>
+<section class="screen active" data-screen="1">
+  <div class="hero-card">
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+    <p class="eyebrow">A mathematical discovery studio</p>
+    <h1 class="zoom-title"><span>INTERACTIVE</span><span>SPECIAL NUMBERS</span><span>EXPLORER</span></h1>
+    <h2 class="subtitle">An AI-Assisted Module to Explore the Fun of Number Theory</h2>
+    <p class="hero-note">Discover patterns • Test conjectures • Verify properties • Explore integer structures</p>
+    <button class="primary" data-go="3">Begin Exploration <span>↗</span></button>
+  </div>
+</section>
+
+<section class="screen" data-screen="2">
+  <div class="section-heading"><p class="eyebrow">People behind the explorer</p><h1>Project Credits</h1><p>Academic guidance, design architecture and technical validation.</p></div>
+  <div class="credit-row">
+    <article class="credit-card pink"><div class="credit-icon">✦</div><h2>Academic Mentor</h2><p>Dr. M. M. Shikare</p></article>
+    <article class="credit-card mint"><div class="credit-icon">⌘</div><h2>Structure Designer &amp;<br>Principal Developer</h2><p>Prof. Madhukar Kasture</p></article>
+    <article class="credit-card peach"><div class="credit-icon">◎</div><h2>Technical Advisor &amp;<br>Testing Engineer</h2><p>Dr. M. G. Shrigan</p></article>
+  </div>
+  <div class="note-box">This educational explorer combines exact integer arithmetic, computational experimentation and curated mathematical references.</div>
+</section>
+
+<section class="screen" data-screen="3">
+  <div class="section-heading"><p class="eyebrow">01 / Explore</p><h1>Special Number Workbench</h1><p>Enter an integer and inspect its arithmetic signatures.</p></div>
+  <div class="workbench">
+    <div class="panel lavender">
+      <label for="numberInput">Positive integer n</label>
+      <div class="input-line"><input id="numberInput" type="number" min="1" max="1000000000000" value="153"><button id="exploreBtn" class="primary">Explore</button></div>
+      <label for="topicSelect">Focus property</label>
+      <select id="topicSelect"><option value="all">All available properties</option></select>
+      <div class="quick-values"><button data-value="6">6</button><button data-value="28">28</button><button data-value="153">153</button><button data-value="496">496</button><button data-value="2025">2025</button></div>
+      <p class="micro">The backend uses integer-safe algorithms. A configured upper bound protects response time.</p>
+    </div>
+    <div class="panel butter result-panel"><div class="result-top"><span>COMPUTED REPORT</span><span id="statusBadge">READY</span></div><div id="results"><p>Choose an integer and press Explore.</p></div></div>
+  </div>
+  <div class="cards-grid" id="propertyCards"></div>
+</section>
+
+<section class="screen" data-screen="4">
+  <div class="section-heading"><p class="eyebrow">02 / Catalogue</p><h1>Families of Special Numbers</h1><p>Definitions are operationalized as explicit tests; some families overlap.</p></div>
+  <div class="catalog-grid" id="catalogGrid"></div>
+</section>
+
+<section class="screen" data-screen="5">
+  <div class="section-heading"><p class="eyebrow">03 / Experiment</p><h1>Generate and Observe</h1><p>Generate a bounded sequence and examine its members.</p></div>
+  <div class="panel aqua experiment">
+    <label>Number family <select id="generateTopic"></select></label>
+    <label>Search limit <input id="searchLimit" type="number" min="10" max="100000" value="500"></label>
+    <button id="generateBtn" class="primary">Generate sequence</button>
+    <div id="generated" class="sequence-output">Your generated values will appear here.</div>
+  </div>
+</section>
+
+<section class="screen" data-screen="6">
+  <div class="section-heading"><p class="eyebrow">04 / Mathematical toolkit</p><h1>Formulae &amp; Invariants</h1><p>Exact formulas make each classification auditable.</p></div>
+  <div class="formula-grid">
+    <article class="formula-card pink"><h2>Proper-divisor sum</h2><div class="formula">s(n) = Σ<sub>d|n, d&lt;n</sub> d</div><p>Perfect: s(n)=n; abundant: s(n)&gt;n; deficient: s(n)&lt;n.</p></article>
+    <article class="formula-card mint"><h2>Euler totient</h2><div class="formula">φ(n) = n ∏<sub>p|n</sub>(1−1/p)</div><p>Counts integers from 1 to n coprime to n.</p></article>
+    <article class="formula-card peach"><h2>Digital power sum</h2><div class="formula">A<sub>k</sub>(n)=Σ digit(n)<sup>k</sup></div><p>Armstrong / narcissistic test: A<sub>digits(n)</sub>(n)=n.</p></article>
+    <article class="formula-card lavender"><h2>Triangular numbers</h2><div class="formula">T<sub>m</sub> = m(m+1)/2</div><p>Equivalent test: 8n+1 is an odd perfect square.</p></article>
+    <article class="formula-card butter"><h2>Fibonacci recurrence</h2><div class="formula">F₀=0, F₁=1; Fₙ=Fₙ₋₁+Fₙ₋₂</div><p>Membership can be tested by sequence generation or the identity 5n²±4 square.</p></article>
+    <article class="formula-card aqua"><h2>Harshad / Niven</h2><div class="formula">n mod digitSum(n) = 0</div><p>Divisibility by the sum of decimal digits.</p></article>
+  </div>
+</section>
+
+<section class="screen" data-screen="7">
+  <div class="section-heading"><p class="eyebrow">05 / Research shelf</p><h1>Literature &amp; Reference Review</h1><p>Selected authoritative resources for definitions, sequences, identities and computational verification.</p></div>
+  <div class="literature-grid">
+    <article class="lit-card"><span class="blink-tag">FOUNDATIONAL DATABASE</span><h2>OEIS — On-Line Encyclopedia of Integer Sequences</h2><p>Sequence records supply terms, offsets, references, formulas and cross-links. A sequence match is a discovery aid, not proof of a conjecture.</p><a target="_blank" rel="noopener" href="https://oeis.org/">Open OEIS ↗</a></article>
+    <article class="lit-card"><span class="blink-tag">REFERENCE WORK</span><h2>Wolfram MathWorld: Integer Sequence</h2><p>Overview of integer sequences and computational approaches, including recurrence and generating-function recognition.</p><a target="_blank" rel="noopener" href="https://mathworld.wolfram.com/IntegerSequence.html">Read entry ↗</a></article>
+    <article class="lit-card"><span class="blink-tag">RESEARCH REVIEW</span><h2>Sloane — “A Handbook of Integer Sequences” Fifty Years Later</h2><p>Historical and editorial perspective on the OEIS, its scope, curation and role as a community-maintained mathematical resource.</p><a target="_blank" rel="noopener" href="https://doi.org/10.1007/s00283-023-10266-6">Open article ↗</a></article>
+    <article class="lit-card"><span class="blink-tag">FORMULA REFERENCE</span><h2>NIST Digital Library of Mathematical Functions</h2><p>Reliable definitions, identities and computational material, including Fibonacci/Lucas relations and Bernoulli/Euler number theory.</p><a target="_blank" rel="noopener" href="https://dlmf.nist.gov/">Open DLMF ↗</a></article>
+    <article class="lit-card"><span class="blink-tag">NUMBER THEORY</span><h2>NIST DLMF §24.17 — Number-theoretic applications</h2><p>Discusses Bernoulli and Euler numbers, power sums, zeta/L-series and links to classical number theory.</p><a target="_blank" rel="noopener" href="https://dlmf.nist.gov/24.17">Read section ↗</a></article>
+    <article class="lit-card"><span class="blink-tag">SEARCH METHOD</span><h2>OEIS Hints for sequence identification</h2><p>Practical guidance on searching finite integer lists, offsets, transformations and interpreting query relevance.</p><a target="_blank" rel="noopener" href="https://oeis.org/hints.html">Use search hints ↗</a></article>
+  </div>
+  <div class="note-box"><strong>Review method and scope:</strong> this is a curated, topic-oriented literature scan of major reference resources, not a claim of a PRISMA-style exhaustive systematic review. A formal review would define databases, search strings, dates, inclusion criteria and screening records.</div>
+</section>
+
+<section class="screen" data-screen="8">
+  <div class="section-heading"><p class="eyebrow">06 / Verification</p><h1>Scientific Computing Protocol</h1><p>Explore first; verify before claiming a theorem.</p></div>
+  <div class="protocol-grid">
+    <article class="protocol-card pink"><h2>1. Define</h2><p>State the property precisely, including domain, base and edge cases.</p></article>
+    <article class="protocol-card mint"><h2>2. Compute</h2><p>Use exact integer arithmetic; record the algorithm and search bounds.</p></article>
+    <article class="protocol-card peach"><h2>3. Compare</h2><p>Compare initial terms with OEIS or a trusted reference; inspect offsets.</p></article>
+    <article class="protocol-card lavender"><h2>4. Prove</h2><p>Finite experiments suggest patterns. A proof requires a valid argument for all stated cases.</p></article>
+  </div>
+  <div class="note-box final-note">Project baseline • Version 1.0 • Mathematical results are generated by the local Python service; this interface does not claim that an AI has proved a conjecture.</div>
+</section>
+</main>
+<footer>INTERACTIVE SPECIAL NUMBERS EXPLORER <span>· Exact arithmetic · Curious minds · Number theory</span></footer>
+<script src="./assets/api-config.js"></script>
+<script src="./assets/app.js"></script>
+</body></html>
