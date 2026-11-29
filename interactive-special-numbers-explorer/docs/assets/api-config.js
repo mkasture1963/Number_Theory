@@ -4,4 +4,4 @@
  * Example format: https://your-service-name.onrender.com
  * Do not add /api to the value; app.js appends /api.
  */
-window.SNX_API_BASE = "https://YOUR-RENDER-SERVICE.onrender.com";
+window.SNX_API_BASE = "https://number-theory-eeog.onrender.com";
